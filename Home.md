@@ -1,1 +1,1 @@
-Welcome to the MNRestore wiki!
+撒
