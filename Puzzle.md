@@ -1,10 +1,10 @@
-PuzzleState
+PuzzleState：
    辅助枚举，指示拼图是否混乱
    枚举值：
       Original = 0  有序
       Confusion = 1 混乱
 
-Puzzle类
+Puzzle类：
         继承IPuzzle接口，这个类比较简单。
 
         属性定义：
