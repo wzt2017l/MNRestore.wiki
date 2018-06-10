@@ -1,15 +1,8 @@
-辅助枚举，指示拼图是否混乱 
-public enum PuzzleState
-    {
-        /// <summary>
-        /// 有序
-        /// </summary>
-        Original = 0,
-        /// <summary>
-        /// 混乱
-        /// </summary>
-        Confusion = 1
-    }
+PuzzleState
+   辅助枚举，指示拼图是否混乱
+   枚举值：
+      Original = 0  有序
+      Confusion = 1 混乱
 
 Puzzle类
         继承IPuzzle接口，这个类比较简单。
