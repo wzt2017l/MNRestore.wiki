@@ -19,6 +19,7 @@
    定义：|Δr|-|Δc|=Δd , Δd 为行列差,即行差的绝对值减去列差的绝对值。
 
 ![方位1](https://github.com/wzt2017l/MNRestore/blob/master/%E7%A4%BA%E6%84%8F%E5%9B%BE/%E6%8D%95%E8%8E%B71.PNG)
+![方位2](https://github.com/wzt2017l/MNRestore/blob/master/%E7%A4%BA%E6%84%8F%E5%9B%BE/%E6%8D%95%E8%8E%B72.PNG)
 
 
 
