@@ -1,5 +1,5 @@
-![方位1](https://github.com/wzt2017l/MNRestore/blob/master/%E7%A4%BA%E6%84%8F%E5%9B%BE/%E6%8D%95%E8%8E%B71.PNG)    可以将起始位置和目标位置的相对方位分为16种，可以称ρ_1至 ρ_8为基本方位，ρ_9至 ρ_16为复合方位。
-如果你把起始到目标的连线看做向量，那么ρ_9至 ρ_16可以分解为两个基本方位。
+   可以将起始位置和目标位置的相对方位分为16种，可以称ρ_1至 ρ_8为基本方位，ρ_9至 ρ_16为复合方位。
+   如果你把起始到目标的连线看做向量，那么ρ_9至 ρ_16可以分解为两个基本方位。
 如图：
 ![方位示意图](https://github.com/wzt2017l/MNRestore/blob/master/%E7%A4%BA%E6%84%8F%E5%9B%BE/%E5%9B%BE3.jpg)
 
@@ -18,9 +18,7 @@
 
    定义：|Δr|-|Δc|=Δd , Δd 为行列差,即行差的绝对值减去列差的绝对值。
 
-    ![方位1](https://github.com/wzt2017l/MNRestore/blob/master/%E7%A4%BA%E6%84%8F%E5%9B%BE/%E6%8D%95%E8%8E%B71.PNG)
-
-
+![方位1](https://github.com/wzt2017l/MNRestore/blob/master/%E7%A4%BA%E6%84%8F%E5%9B%BE/%E6%8D%95%E8%8E%B71.PNG)
 
 
 
