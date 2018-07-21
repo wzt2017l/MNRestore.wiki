@@ -1,6 +1,7 @@
 拼图助手类，显然打乱拼图和复原拼图的任务由它来完成。
 
 它只有两个属性：
+
         public Queue<Swap> Command { get; set; }//命令队列
 
         public Puzzle puzzle { get; private set; }
